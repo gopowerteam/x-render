@@ -1,5 +1,11 @@
 # @gopowerteam/form-render
 
+## 1.0.2
+
+### Patch Changes
+
+- 同步更新依赖
+
 ## 1.0.1
 
 ### Patch Changes

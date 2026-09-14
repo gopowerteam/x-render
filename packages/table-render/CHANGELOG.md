@@ -1,5 +1,13 @@
 # @gopowerteam/table-render
 
+## 1.0.7
+
+### Patch Changes
+
+- 同步更新依赖
+- Updated dependencies
+  - @gopowerteam/form-render@1.0.2
+
 ## 1.0.6
 
 ### Patch Changes
