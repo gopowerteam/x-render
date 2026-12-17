@@ -30,6 +30,9 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install
+        # CI 不安装 husky git 钩子，避免 commitlint 拒绝 changesets 的 "Version Packages" 提交
+        env:
+          HUSKY: 0
 
       - name: Build Package
         run: pnpm run build
