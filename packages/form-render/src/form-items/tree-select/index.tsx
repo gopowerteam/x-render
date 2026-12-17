@@ -197,8 +197,8 @@ export interface RenderTreeSelectItemOptions {
   placeholder?: string
   // 可清楚
   clearable?: boolean
-  // 可搜索
-  searchable?: boolean
+  // 可搜索，支持传 { retainInputValue: true } 选中后保留输入内容（传对象即开启搜索）
+  searchable?: boolean | { retainInputValue?: boolean }
   // 字段配置
   fieldNames?: TreeFieldNames
   // select options列表
